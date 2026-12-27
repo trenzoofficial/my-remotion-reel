@@ -1,0 +1,23 @@
+{
+  "name": "horus-remotion-reel-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "9:16 Remotion starter template with YouTube search bar, 3D keycap grid, typewriter script card, and GitHub Actions render pipeline.",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render YouTubeAutomationReel out/video.mp4 --codec=h264",
+    "render:still": "remotion still YouTubeAutomationReel out/preview.png --frame=150",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.286",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.286",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "typescript": "^5.6.3"
+  }
+}
